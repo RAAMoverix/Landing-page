@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Copywriter | Landing Page Premium PropTech</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#0B1120',
+                            panel: '#1E293B',
+                            gold: '#EAB308', // Premium accent
+                            goldHover: '#CA8A04',
+                            text: '#F8FAFC',
+                            muted: '#94A3B8'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-text {
+            background: linear-gradient(to right, #EAB308, #FDE047);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-brand-dark text-brand-text font-sans antialiased">
+
+    <!-- COPYWRITER TOOL: H1 Selector (Not part of the final user UI, just for presentation) -->
+    <div class="bg-brand-panel border-b border-gray-800 p-4 sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+            <span class="text-brand-gold font-bold text-sm tracking-widest uppercase flex items-center gap-2">
+                <i data-lucide="pen-tool" class="w-4 h-4"></i> Selector de Copy (H1)
+            </span>
+            <div class="flex gap-2 text-sm">
+                <button onclick="setH1(1)" class="px-4 py-1 rounded bg-brand-dark border border-brand-gold text-brand-gold hover:bg-brand-gold hover:text-brand-dark transition">Opción 1 (Dolor/Deseo)</button>
+                <button onclick="setH1(2)" class="px-4 py-1 rounded bg-brand-dark border border-gray-600 hover:border-white transition" id="btn-2">Opción 2 (Intriga/Autoridad)</button>
+                <button onclick="setH1(3)" class="px-4 py-1 rounded bg-brand-dark border border-gray-600 hover:border-white transition" id="btn-3">Opción 3 (Contraste/Competencia)</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. HÉROE (Above the Fold) -->
+    <header class="relative pt-24 pb-32 overflow-hidden border-b border-gray-800">
+        <!-- Background decorative elements -->
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[800px] bg-brand-gold opacity-5 rounded-full blur-[120px] pointer-events-none"></div>
+        
+        <div class="max-w-5xl mx-auto px-6 relative z-10 text-center">
+            
+            <p class="text-brand-gold font-semibold tracking-wider uppercase text-sm mb-6 flex items-center justify-center gap-2">
+                <span class="w-8 h-[1px] bg-brand-gold"></span>
+                Para Agentes Inmobiliarios y Desarrolladores Premium
+                <span class="w-8 h-[1px] bg-brand-gold"></span>
+            </p>
+
+            <!-- Dynamic H1 -->
+            <h1 id="hero-h1" class="font-heading text-4xl md:text-6xl font-bold leading-tight mb-8">
+                Deja de Perder Tiempo en Visitas Turísticas: <span class="gradient-text">Vende Propiedades Premium 3x Más Rápido con IA.</span>
+            </h1>
+
+            <p class="text-xl text-brand-muted max-w-3xl mx-auto mb-10 leading-relaxed">
+                Descubre cómo nuestro Paquete Digital Premium convierte cualquier inmueble en un Gemelo Virtual interactivo que <strong class="text-white font-medium">filtra curiosos y enamora a compradores reales 24/7</strong>, desde cualquier parte del mundo.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#demo" class="bg-brand-gold text-brand-dark font-bold text-lg px-8 py-4 rounded-lg hover:bg-brand-goldHover transition transform hover:-translate-y-1 shadow-[0_0_20px_rgba(234,179,8,0.3)] w-full sm:w-auto">
+                    Agenda tu Demo Hoy
+                </a>
+                <p class="text-sm text-brand-muted sm:ml-4 flex items-center gap-1">
+                    <i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i> Integración en 48 horas
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. PROBLEMA Y AGITACIÓN (PAS) -->
+    <section class="py-24 bg-[#080d1a]">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                
+                <div class="space-y-6">
+                    <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-red-500/10 text-red-500 mb-2">
+                        <i data-lucide="alert-triangle" class="w-6 h-6"></i>
+                    </div>
+                    <h2 class="font-heading text-3xl md:text-4xl font-bold">
+                        ¿Sientes que trabajas como <span class="text-red-400">"guía turístico"</span> en lugar de cerrador de ventas?
+                    </h2>
+                    
+                    <div class="space-y-4 text-brand-muted text-lg leading-relaxed">
+                        <p>
+                            <strong class="text-white">Sabes lo frustrante que es.</strong> Inviertes presupuesto en campañas, bloqueas tu agenda, cruzas la ciudad en pleno tráfico... solo para descubrir a los 5 minutos que el "cliente" no tiene el presupuesto, o que la distribución "no le convence en persona".
+                        </p>
+                        <p>
+                            Cada visita fallida no solo te cuesta gasolina y horas de tu vida. <strong class="text-red-400 font-medium">Te cuesta el cliente real que no pudiste atender.</strong>
+                        </p>
+                        <p>
+                            Mientras tú te desgastas mostrando casas a curiosos, las agencias de élite de tu competencia ya están cerrando tratos internacionales a distancia. Están usando tecnología que hace el trabajo pesado por ellos, proyectando una imagen de innovación que tú aún no tienes. <strong class="text-white">Te estás quedando atrás, y tus comisiones lo están sintiendo.</strong>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-brand-panel p-8 rounded-2xl border border-gray-800 relative">
+                    <div class="absolute -top-4 -right-4 w-24 h-24 bg-brand-gold/20 blur-2xl rounded-full"></div>
+                    <h3 class="font-heading text-2xl font-bold mb-6 flex items-center gap-3">
+                        <i data-lucide="sparkles" class="text-brand-gold w-6 h-6"></i>
+                        Pero no tiene que ser así...
+                    </h3>
+                    <p class="text-brand-muted text-lg leading-relaxed mb-8">
+                        Imagina tener a un equipo trabajando para ti las 24 horas del día. Un sistema que muestra la propiedad en su versión más lujosa, responde dudas al instante y <strong>filtra implacablemente a los verdaderos compradores</strong> antes de que tu teléfono siquiera suene.
+                    </p>
+                    <a href="#demo" class="text-brand-gold font-semibold hover:underline flex items-center gap-2 group">
+                        Descubre la Solución <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SOLUCIÓN Y BENEFICIOS (El Vehículo del Cambio) -->
+    <section class="py-24 relative">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="font-heading text-3xl md:text-5xl font-bold mb-6">
+                    Tu Nuevo <span class="gradient-text">Ecosistema de Cierre Automatizado</span>
+                </h2>
+                <p class="text-xl text-brand-muted">
+                    No vendemos "tours virtuales". Implementamos un motor de conversión premium que transforma la manera en que tus clientes experimentan, desean y compran tus propiedades.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Benefit 1 -->
+                <div class="bg-brand-panel border border-gray-800 p-8 rounded-xl hover:border-brand-gold/50 transition group">
+                    <div class="w-12 h-12 bg-brand-dark rounded-lg flex items-center justify-center mb-6 text-brand-gold group-hover:scale-110 transition">
+                        <i data-lucide="globe-2" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Muestra propiedades en 3 continentes antes del almuerzo</h3>
+                    <p class="text-brand-muted">
+                        Tus compradores internacionales caminarán por la propiedad desde su sofá con nuestros <strong>Recorridos 360° inmersivos</strong>, acelerando su decisión de compra sin necesidad de vuelos, visas ni esperas.
+                    </p>
+                </div>
+
+                <!-- Benefit 2 -->
+                <div class="bg-brand-panel border border-gray-800 p-8 rounded-xl hover:border-brand-gold/50 transition group">
+                    <div class="w-12 h-12 bg-brand-dark rounded-lg flex items-center justify-center mb-6 text-brand-gold group-hover:scale-110 transition">
+                        <i data-lucide="wand-2" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Enamora a primera vista (incluso si está vacía)</h3>
+                    <p class="text-brand-muted">
+                        Nuestro <strong>Vaciado y Rediseño Virtual por IA</strong> elimina distracciones o amuebla espacios vacíos en segundos. Mostramos el máximo potencial del lugar, logrando que el cliente se imagine viviendo ahí al instante.
+                    </p>
+                </div>
+
+                <!-- Benefit 3 -->
+                <div class="bg-brand-panel border border-gray-800 p-8 rounded-xl hover:border-brand-gold/50 transition group">
+                    <div class="w-12 h-12 bg-brand-dark rounded-lg flex items-center justify-center mb-6 text-brand-gold group-hover:scale-110 transition">
+                        <i data-lucide="shield-check" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Despídete de los "turistas inmobiliarios"</h3>
+                    <p class="text-brand-muted">
+                        Tus <strong>Agentes Digitales automatizados</strong> responden dudas clave y perfilan al prospecto. Tú solo irás a visitas presenciales con clientes que tienen el presupuesto y la intención real de compra.
+                    </p>
+                </div>
+
+                <!-- Benefit 4 -->
+                <div class="bg-brand-panel border border-gray-800 p-8 rounded-xl hover:border-brand-gold/50 transition group lg:col-span-1 md:col-span-2">
+                    <div class="w-12 h-12 bg-brand-dark rounded-lg flex items-center justify-center mb-6 text-brand-gold group-hover:scale-110 transition">
+                        <i data-lucide="key" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Cero dolores de cabeza tecnológicos para ti</h3>
+                    <p class="text-brand-muted">
+                        Es una solución <strong>100% "llave en mano"</strong>. Nosotros nos encargamos de todo el escaneo y la programación técnica. Tú solo recibes un enlace elegante listo para compartir y maravillar a tus prospectos.
+                    </p>
+                </div>
+
+                <!-- Benefit 5 -->
+                <div class="bg-brand-panel border border-gray-800 p-8 rounded-xl hover:border-brand-gold/50 transition group lg:col-span-2 md:col-span-2">
+                    <div class="w-12 h-12 bg-brand-dark rounded-lg flex items-center justify-center mb-6 text-brand-gold group-hover:scale-110 transition">
+                        <i data-lucide="trending-up" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Conviértete en la agencia que todos quieren contratar</h3>
+                    <p class="text-brand-muted">
+                        Al presentar tus captaciones con esta tecnología, proyectas un estatus premium inalcanzable para agencias tradicionales. Esto <strong>justifica comisiones más altas</strong> y hace que los dueños de propiedades te busquen a ti para darte exclusivas.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="mt-16 text-center">
+                <a href="#demo" class="inline-block bg-brand-gold text-brand-dark font-bold text-lg px-10 py-4 rounded-lg hover:bg-brand-goldHover transition transform hover:-translate-y-1 shadow-[0_0_20px_rgba(234,179,8,0.2)]">
+                    Quiero este Sistema en mi Agencia
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. PRUEBA SOCIAL (Placeholders ideales) -->
+    <section class="py-24 bg-[#080d1a] border-y border-gray-800">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="font-heading text-3xl md:text-4xl font-bold text-center mb-16">
+                Lo que dicen los líderes del sector
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-brand-dark p-8 rounded-2xl border border-gray-800 relative">
+                    <i data-lucide="quote" class="absolute top-6 right-6 w-10 h-10 text-gray-700 opacity-50"></i>
+                    <div class="flex text-brand-gold mb-4">
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                    <p class="text-lg text-gray-300 italic mb-6 relative z-10">
+                        "Antes perdía unas 15 horas a la semana mostrando propiedades a personas que jamás iban a comprar. Desde que implementamos los Gemelos Virtuales, <strong>mis visitas presenciales se redujeron a la mitad, pero mis cierres aumentaron un 40%</strong>. Los clientes llegan a la cita física ya convencidos. Es brutal."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-gray-700 rounded-full flex items-center justify-center text-sm font-bold text-gray-400">
+                            FOTO
+                        </div>
+                        <div>
+                            <p class="font-bold text-white">[Nombre Apellido]</p>
+                            <p class="text-sm text-brand-gold">Director, [Nombre de Agencia Top]</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-brand-dark p-8 rounded-2xl border border-gray-800 relative">
+                    <i data-lucide="quote" class="absolute top-6 right-6 w-10 h-10 text-gray-700 opacity-50"></i>
+                    <div class="flex text-brand-gold mb-4">
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                    <p class="text-lg text-gray-300 italic mb-6 relative z-10">
+                        "Logramos vender un penthouse de $2M USD a un inversor en Europa que nunca pisó el país hasta el día de la firma. El agente digital resolvió sus dudas a las 3 AM (nuestra hora) basándose en el recorrido 360°. <strong>Esta tecnología se pagó sola en la primera semana.</strong>"
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-gray-700 rounded-full flex items-center justify-center text-sm font-bold text-gray-400">
+                            FOTO
+                        </div>
+                        <div>
+                            <p class="font-bold text-white">[Nombre Apellido]</p>
+                            <p class="text-sm text-brand-gold">Desarrollador Inmobiliario</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. MANEJO DE OBJECIONES (FAQ) -->
+    <section class="py-24">
+        <div class="max-w-3xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="font-heading text-3xl md:text-4xl font-bold mb-4">
+                    Respuestas Claras para Decisiones Inteligentes
+                </h2>
+                <p class="text-brand-muted">Elimina tus dudas y descubre lo fácil que es dar el salto.</p>
+            </div>
+
+            <div class="space-y-4">
+                <!-- FAQ 1 (Time/Difficulty) -->
+                <div class="bg-brand-panel border border-gray-800 rounded-lg p-6">
+                    <h4 class="text-lg font-bold text-white mb-3 flex items-start gap-3">
+                        <i data-lucide="help-circle" class="w-6 h-6 text-brand-gold flex-shrink-0 mt-0.5"></i>
+                        ¿Necesito saber de tecnología o comprar equipos caros para que esto funcione?
+                    </h4>
+                    <p class="text-brand-muted pl-9 leading-relaxed">
+                        En absoluto. Este es un servicio 100% "llave en mano". Nuestro equipo se encarga de todo el proceso: el escaneo físico, la aplicación de Inteligencia Artificial y la programación. Tú solo recibes un enlace final listo para enviarlo por WhatsApp a tus clientes o colocarlo en tu sitio web. <strong>Si sabes enviar un mensaje, sabes usar nuestra plataforma.</strong>
+                    </p>
+                </div>
+
+                <!-- FAQ 2 (Price) -->
+                <div class="bg-brand-panel border border-gray-800 rounded-lg p-6">
+                    <h4 class="text-lg font-bold text-white mb-3 flex items-start gap-3">
+                        <i data-lucide="help-circle" class="w-6 h-6 text-brand-gold flex-shrink-0 mt-0.5"></i>
+                        ¿Es una inversión demasiado alta para mi agencia o desarrollo?
+                    </h4>
+                    <p class="text-brand-muted pl-9 leading-relaxed">
+                        Piénsalo así: ¿Cuánto dinero pierdes al tener una propiedad estancada durante 6 meses? ¿O cuánto vale tu tiempo perdido en 10 visitas físicas que no cierran? Nuestro paquete cuesta <strong>una fracción mínima de la comisión de una sola venta</strong> y está diseñado matemáticamente para darte un Retorno de Inversión (ROI) positivo desde la primera operación que logres acelerar.
+                    </p>
+                </div>
+
+                <!-- FAQ 3 (Trust) -->
+                <div class="bg-brand-panel border border-gray-800 rounded-lg p-6">
+                    <h4 class="text-lg font-bold text-white mb-3 flex items-start gap-3">
+                        <i data-lucide="help-circle" class="w-6 h-6 text-brand-gold flex-shrink-0 mt-0.5"></i>
+                        ¿Realmente los clientes compran así o prefieren la visita física tradicional?
+                    </h4>
+                    <p class="text-brand-muted pl-9 leading-relaxed">
+                        El gemelo virtual no elimina tu visita física final; <strong>la optimiza drásticamente</strong>. Actúa como el filtro perfecto. Los datos demuestran que quien agenda una visita presencial *después* de haber explorado el recorrido 360°, ya tiene una intención de compra superior al 80%. Nosotros no evitamos que veas clientes, hacemos que solo veas a los que ya tienen la billetera en la mano.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. CIERRE (La oferta final) -->
+    <section id="demo" class="py-24 relative overflow-hidden">
+        <div class="absolute inset-0 bg-brand-gold/10"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-[300px] bg-brand-gold opacity-10 blur-[100px] pointer-events-none"></div>
+        
+        <div class="max-w-4xl mx-auto px-6 relative z-10 text-center bg-brand-panel border border-brand-gold/30 p-12 md:p-16 rounded-3xl shadow-2xl">
+            
+            <h2 class="font-heading text-3xl md:text-5xl font-bold mb-6 text-white">
+                El mercado inmobiliario ya cambió.
+            </h2>
+            
+            <p class="text-xl text-gray-300 mb-10 leading-relaxed max-w-2xl mx-auto">
+                Los compradores premium hoy exigen experiencias premium. No dejes que la competencia te robe a los mejores clientes mientras tú sigues dependiendo de fotos estáticas y visitas desgastantes. <strong>Da el salto hacia el futuro de los bienes raíces y recupera tu tiempo hoy mismo.</strong>
+            </p>
+
+            <button class="bg-brand-gold text-brand-dark font-black text-xl px-12 py-5 rounded-xl hover:bg-brand-goldHover transition transform hover:scale-105 shadow-[0_0_30px_rgba(234,179,8,0.4)] w-full sm:w-auto animate-pulse">
+                Agenda tu Demo Hoy
+            </button>
+            <p class="text-sm text-brand-gold mt-4 font-medium flex items-center justify-center gap-2">
+                <i data-lucide="clock" class="w-4 h-4"></i> Plazas limitadas para integraciones este mes.
+            </p>
+        </div>
+    </section>
+
+    <footer class="bg-brand-dark py-8 border-t border-gray-800 text-center text-brand-muted text-sm">
+        <p>&copy; 2024 Innovación Inmobiliaria. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Initialize Icons and H1 Logic -->
+    <script>
+        lucide.createIcons();
+
+        const h1Options = {
+            1: 'Deja de Perder Tiempo en Visitas Turísticas: <span class="gradient-text">Vende Propiedades Premium 3x Más Rápido con IA.</span>',
+            2: 'El Secreto de las Agencias Top para <span class="gradient-text">Cerrar Ventas Internacionales Sin Moverse de la Oficina.</span>',
+            3: '<span class="gradient-text">Transforma tus Inmuebles en Imanes de Compradores</span> (Mientras tu Competencia Sigue Usando Fotos Aburridas).'
+        };
+
+        function setH1(option) {
+            const heading = document.getElementById('hero-h1');
+            heading.style.opacity = 0;
+            
+            setTimeout(() => {
+                heading.innerHTML = h1Options[option];
+                heading.style.transition = "opacity 0.3s ease";
+                heading.style.opacity = 1;
+            }, 300);
+
+            // Update button styles for UI feedback
+            for(let i=1; i<=3; i++) {
+                const btn = document.querySelector(`button[onclick="setH1(${i})"]`);
+                if(i === option) {
+                    btn.className = "px-4 py-1 rounded bg-brand-dark border border-brand-gold text-brand-gold hover:bg-brand-gold hover:text-brand-dark transition";
+                } else {
+                    btn.className = "px-4 py-1 rounded bg-brand-dark border border-gray-600 text-brand-muted hover:border-white hover:text-white transition";
+                }
+            }
+        }
+    </script>
+</body>
+</html>
